@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "pteropus-conspicillatus",
+  "domain": "biosphere",
+  "work_packet": "TW-22",
+  "entity_iri": "https://ecopunk.org/entity/taxa/pteropus-conspicillatus",
+  "entry_source": "source/pteropus-conspicillatus.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
